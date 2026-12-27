@@ -1,0 +1,22 @@
+{
+  "active": {
+    "seconds": 7.0,
+    "cpu_seconds": 0.82,
+    "avg_cpu_one_core_percent": 11.714,
+    "rss_end_bytes": 52760576
+  },
+  "paused": {
+    "seconds": 7.001,
+    "cpu_seconds": 0.01,
+    "avg_cpu_one_core_percent": 0.143,
+    "rss_end_bytes": 52760576
+  },
+  "paused_state": {
+    "monitor_keys": 0,
+    "weather_keys": 0,
+    "audio_active": false,
+    "mapped_panels": 0,
+    "requested_visible": 6
+  },
+  "restored_mapped_panels": 6
+}

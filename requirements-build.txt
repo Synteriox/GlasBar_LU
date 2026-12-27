@@ -1,0 +1,6 @@
+# Direct dependencies for the Windows x64 CPython 3.11 RC build.
+# The build records the full resolved environment separately.
+Pillow==13.0.0
+psutil==7.2.2
+PyAudioWPatch==0.2.12.9
+PyInstaller==6.22.3

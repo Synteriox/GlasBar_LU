@@ -1,0 +1,2 @@
+# Optional Windows output loopback; clock and system widgets do not require it.
+PyAudioWPatch>=0.2.12.9,<0.3 ; sys_platform == "win32"
